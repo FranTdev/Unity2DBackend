@@ -11,7 +11,7 @@ scripts/
 ├── build-signalr-unity.bat   # Script automatizado de extracción para Windows
 ├── build-signalr-unity.sh    # Script automatizado de extracción para Linux / macOS
 ├── SignalR_Unity_Libs/       # Carpetas con las 30 DLLs compiladas en .NET Standard 2.1 (Generado por el script)
-└── UnityClient/              # Scripts de C# listos para copiar a tu proyecto de Unity
+└── UnityScripts/              # Scripts de C# listos para copiar a tu proyecto de Unity
     ├── NetworkManager.cs     # Componente MonoBehaviour principal para gestionar WebSockets / SignalR
     └── NetworkDTOs.cs        # DTOs de datos serializables (PlayerMovementDto, ChatMessageDto)
 ```
@@ -47,9 +47,9 @@ El script creará automáticamente la carpeta **`scripts/SignalR_Unity_Libs/`** 
    Assets/Plugins/SignalR_Unity_Libs/
    ```
 
-2. Copia la carpeta **`scripts/UnityClient/`** a la ruta **`Assets/Scripts/`** en tu proyecto de Unity:
+2. Copia la carpeta **`scripts/UnityScripts/`** a la ruta **`Assets/Scripts/`** en tu proyecto de Unity:
    ```text
-   Assets/Scripts/UnityClient/
+   Assets/Scripts/UnityScripts/
    ```
 
 ---
@@ -57,7 +57,7 @@ El script creará automáticamente la carpeta **`scripts/SignalR_Unity_Libs/`** 
 ### Paso 3: Configurar el `NetworkManager` en la Escena de Unity
 
 1. En Unity, crea un **Empty GameObject** en la jerarquía de tu escena y nómbralo `NetworkManager`.
-2. Arrastra el script [`NetworkManager.cs`](file:///c:/Users/FranT/Desktop/Back-End/.NET/SenaVirtualBackend/scripts/UnityClient/NetworkManager.cs) hacia el objeto `NetworkManager`.
+2. Arrastra el script [`NetworkManager.cs`](file:///c:/Users/FranT/Desktop/Back-End/.NET/SenaVirtualBackend/scripts/UnityScripts/NetworkManager.cs) hacia el objeto `NetworkManager`.
 3. En el **Inspector**:
    * **Server Url:** `http://localhost:5240/hubs/game`
    * **Auto Connect On Start:** `true`

@@ -63,7 +63,7 @@ SenaVirtualBackend/
     ├── build-signalr-unity.bat       # Script extractor de DLLs para Windows
     ├── build-signalr-unity.sh        # Script extractor de DLLs para Linux/macOS
     ├── README.md                     # Guía técnica de uso para desarrolladores Unity
-    └── UnityClient/                  # Componentes C# listos para Unity (NetworkManager.cs)
+    └── UnityScripts/                 # Componentes C# listos para Unity (NetworkManager.cs)
 ```
 
 ---
@@ -195,9 +195,9 @@ docker-compose up -d --build
    - **Linux/macOS:** Ejecuta [`scripts/build-signalr-unity.sh`](file:///c:/Users/FranT/Desktop/Back-End/.NET/SenaVirtualBackend/scripts/build-signalr-unity.sh)
 2. **Copiar a Unity:**
    - Mueve la carpeta generada `scripts/SignalR_Unity_Libs/` a `Assets/Plugins/` en tu proyecto de Unity.
-   - Mueve la carpeta `scripts/UnityClient/` a `Assets/Scripts/` en tu proyecto de Unity.
+   - Mueve la carpeta `scripts/UnityScripts/` a `Assets/Scripts/` en tu proyecto de Unity.
 3. **Consumo desde C# en Unity:**
-   Usa el componente [`NetworkManager.cs`](file:///c:/Users/FranT/Desktop/Back-End/.NET/SenaVirtualBackend/scripts/UnityClient/NetworkManager.cs):
+   Usa el componente [`NetworkManager.cs`](file:///c:/Users/FranT/Desktop/Back-End/.NET/SenaVirtualBackend/scripts/UnityScripts/NetworkManager.cs):
    ```csharp
    using Unity2D.Client;
 
