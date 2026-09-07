@@ -5,7 +5,12 @@ var builder = WebApplication.CreateBuilder(args);
 // A. Registrar servicios en el contenedor de Inyección de Dependencias
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
-builder.Services.AddSignalR(); // Habilita el motor de SignalR para WebSockets
+builder.Services.AddSignalR()
+    .AddJsonProtocol(options =>
+    {
+        // Evita que .NET convierta las propiedades a camelCase (mantiene PascalCase)
+        options.PayloadSerializerOptions.PropertyNamingPolicy = null;
+    });
 
 // Configurar CORS para permitir que clientes Unity (incluyendo compilaciones WebGL o editor) se conecten
 builder.Services.AddCors(options =>
