@@ -42,11 +42,10 @@ You need the .NET 9 SDK.
 dotnet run --project src/Unity2D.WebApi
 ```
 
-With `dotnet run` the server uses the port in `launchSettings.json` (http://localhost:5095).
-The Unity `NetworkManager` connects to `http://localhost:5240/hubs/game` by default, so change
-one of them to match.
+The server listens on http://localhost:5240. This is also the default URL in the Unity
+`NetworkManager` (`http://localhost:5240/hubs/game`).
 
-With Docker the server listens on port 5240:
+With Docker it uses the same port:
 
 ```bash
 docker compose up -d --build
